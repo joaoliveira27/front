@@ -1,0 +1,64 @@
+body {
+
+    margin: 0%; 
+    font-family: Arial, sans-serif;
+
+
+}
+
+   .white_text {
+    color: rgb(255, 255, 255);
+   } 
+.menu{
+    display: flex; /*ativa o flexbox*/
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: black;
+    padding: 30px;
+
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    margin-left: 15px
+}
+
+.menu a:hover{
+    color:greenyellow;
+}
+
+.grid-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.card{ 
+    background-color: rgb(254, 230, 11);
+    padding: 40px;
+    text-align: center;
+    font-size: 40px;
+    border-radius: 50px;
+    transition: 1s;
+}
+.card:hover {
+    background-color: brown;
+    transform: scale(1.2);
+}
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    } 
+    to {
+        opacity: 1;
+        transform: aparecer 2s ease
+    }
+}
+
+.card{
+    animation: aparecer 10s ease;
+}
